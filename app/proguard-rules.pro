@@ -1,0 +1,2 @@
+-keep class com.alrashidi.salatak.data.** { *; }
+-keep class com.alrashidi.salatak.model.** { *; }

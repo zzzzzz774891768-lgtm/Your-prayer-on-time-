@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">صلاتك بوقتها</string>
+    <string name="app_subtitle">نظّم يومك وحسّن حياتك</string>
+    <string name="widget_description">يعرض الصلاة القادمة والوقت المتبقي والتاريخ الهجري</string>
+</resources>
