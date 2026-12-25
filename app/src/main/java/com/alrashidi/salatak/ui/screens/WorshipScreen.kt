@@ -357,10 +357,8 @@ private fun KhatmaTab(
                 Spacer(Modifier.height(10.dp))
                 Button(
                     onClick = {
-                        val msg = "تقدمي في الختمة عبر تطبيق صلاتك بوقتها:
-" +
-                            "وصلت إلى الصفحة $page (الجزء $juz من 30) — نسبة الإنجاز ${(progress * 100).toInt()}%.
-" +
+                        val msg = "تقدمي في الختمة عبر تطبيق صلاتك بوقتها:\n" +
+                            "وصلت إلى الصفحة $page (الجزء $juz من 30) — نسبة الإنجاز ${(progress * 100).toInt()}%.\n" +
                             "اللهم تقبل منا ومنكم صالح الأعمال."
                         onShareKhatma(msg)
                     },
