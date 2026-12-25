@@ -2,4 +2,5 @@
     <string name="app_name">صلاتك بوقتها</string>
     <string name="app_subtitle">نظّم يومك وحسّن حياتك</string>
     <string name="widget_description">يعرض الصلاة القادمة والوقت المتبقي والتاريخ الهجري</string>
+    <string name="widget_bar_description">شريط الصلوات الخمس اليوم على الشاشة الرئيسية</string>
 </resources>
